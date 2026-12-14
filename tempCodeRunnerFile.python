@@ -1,0 +1,24 @@
+# Class Induk
+class Kendaran:
+    def __init__(self, merk, tahun):
+        self.merk = merk
+        self.tahun = tahun
+
+    def info(self):
+        print("Memanggil metode induk Kendaran")
+
+# Class Anak (Inheritance)
+class Mobil(Kendaran):
+    def __init__(self, merk, tahun, pintu, transmisi):
+        # Memanggil konstruktor kelas induk
+        super().__init__(merk, tahun)
+        self.pintu = pintu
+        self.transmisi = transmisi
+
+    def klakson(self):
+        print("Memanggil metode anak Mobil")
+
+# Instansiasi Objek
+obj = Mobil("nilai", "nilai", "nilai_anak", "nilai_anak")
+obj.info()
+obj.klakson()
